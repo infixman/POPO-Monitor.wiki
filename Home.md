@@ -1,5 +1,5 @@
 ### **歡迎使用PopoMonitor - 波波監視器**
-* 關於波波監視器
+* [關於波波監視器](https://github.com/infixman/POPO-Monitor/wiki/%E9%97%9C%E6%96%BC%E6%B3%A2%E6%B3%A2%E7%9B%A3%E8%A6%96%E5%99%A8)
 * 安裝手冊
    1. 開始前準備
    2. 建立頻道
