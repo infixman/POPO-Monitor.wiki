@@ -9,3 +9,4 @@
     6. [下載波波監視器主程式](https://github.com/infixman/POPO-Monitor/wiki/2.6.-%E4%B8%8B%E8%BC%89%E6%B3%A2%E6%B3%A2%E7%9B%A3%E8%A6%96%E5%99%A8%E4%B8%BB%E7%A8%8B%E5%BC%8F)
     7. [設定及使用波波監視器](https://github.com/infixman/POPO-Monitor/wiki/2.7.-%E8%A8%AD%E5%AE%9A%E5%8F%8A%E4%BD%BF%E7%94%A8%E6%B3%A2%E6%B3%A2%E7%9B%A3%E8%A6%96%E5%99%A8)
 * [常見問答](https://github.com/infixman/POPO-Monitor/wiki/3.-%E5%B8%B8%E8%A6%8B%E5%95%8F%E7%AD%94)
+* [程式下載](https://github.com/infixman/POPO-Monitor/releases/latest)
